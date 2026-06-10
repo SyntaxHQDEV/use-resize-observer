@@ -18,6 +18,10 @@
     "type": "git",
     "url": "https://github.com/janpoem/use-resize-observer"
   },
+  "homepage": "https://github.com/janpoem/use-resize-observer#readme",
+  "bugs": {
+    "url": "https://github.com/janpoem/use-resize-observer/issues"
+  },
   "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
